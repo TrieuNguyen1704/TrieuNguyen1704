@@ -46,10 +46,10 @@
 ### 📊 Thống kê GitHub (GitHub Analytics)
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=<username>&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=<username>&layout=compact&langs_count=6&theme=tokyonight&hide_border=true"/>
+  <img height="180em" src="https://github-readme-stats-fast.vercel.app/api?username=USERNAME_CUA_ANH&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
+  <img height="180em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=USERNAME_CUA_ANH&layout=compact&langs_count=6&theme=tokyonight&hide_border=true"/>
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=<username>&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=USERNAME_CUA_ANH&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
